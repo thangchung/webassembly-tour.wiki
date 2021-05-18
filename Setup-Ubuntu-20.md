@@ -29,3 +29,8 @@ eval $(docker-machine env default) # change env to current docker
 
 docker-machine ip # use this IP to push on docker registry
 ```
+
+
+```bash
+curl -L -O -C - http://ftp.ussg.iu.edu/linux/centos/latest/isos/file.iso # curl download with resume
+```

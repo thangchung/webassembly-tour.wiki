@@ -40,3 +40,9 @@ curl -L -O -C - http://ftp.ussg.iu.edu/linux/centos/latest/isos/file.iso # curl 
 git config --global user.name "your username"
 git config --global user.email "your email"
 ```
+
+```bash
+# Insufficient permissions to access MicroK8s.
+sudo usermod -a -G microk8s thangchung
+sudo chown -f -R thangchung ~/.kube
+```

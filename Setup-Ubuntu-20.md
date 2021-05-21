@@ -46,3 +46,8 @@ git config --global user.email "your email"
 sudo usermod -a -G microk8s thangchung
 sudo chown -f -R thangchung ~/.kube
 ```
+
+```bash
+# alias microk8s.kubectl to kubectl
+sudo snap alias microk8s.kubectl kubectl
+```

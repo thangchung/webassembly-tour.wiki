@@ -2,6 +2,7 @@
 - https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/
 - https://github.com/bytecodealliance/wasmtime/blob/main/docs/WASI-background.md
 - https://www.linkedin.com/pulse/cloud-native-predictions-2021-beyond-chris-aniszczyk/
+- https://labs.imaginea.com/talk-the-nuts-and-bolts-of-webassembly/ <= history
 
 - https://blog.logrocket.com/webassembly-runtimes-compared/
 - https://www.webassemblyman.com/webassembly_front_end_web_development.html

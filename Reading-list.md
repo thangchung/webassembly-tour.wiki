@@ -27,6 +27,7 @@
 # Review projects
 - https://github.com/innobead/wasm-demo
 - https://wasmbyexample.dev/home.en-us.html
+- https://github.com/torch2424/wasm-matrix
 - https://wascc.dev/ & https://wasmcloud.dev/reference/wapc/protocol/
 - https://lunatic.solutions/
 - https://community.suse.com/posts/introducing-kubewarden-an-open-source-policy-engine

@@ -1,5 +1,7 @@
 # Refs
 
+- WebAssembly has problems with interactive files, threads, and sockets. So that we need WASI
+
 ## WAGI
 
 - Build TODO app with the domain just likes https://github.com/featherhttp/tutorial/blob/master/Sample/TodoApi/Program.cs
